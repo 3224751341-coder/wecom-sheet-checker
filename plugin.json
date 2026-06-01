@@ -1,0 +1,7 @@
+{
+  "name": "wecom-sheet-checker",
+  "version": "1.0.0",
+  "description": "检查企业微信在线表格列填写情况，后台提取全量数据，绕过筛选",
+  "author": "梁赛威",
+  "skills": ["回访检查"]
+}
